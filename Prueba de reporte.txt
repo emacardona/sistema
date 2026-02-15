@@ -1,0 +1,45 @@
+=====================================
+REPORTE DE CONTROL DE CAMBIOS
+=====================================
+Generado: 2026-02-15
+=====================================
+
+RESUMEN:
+Total de cambios: 3
+Aprobados: 0
+Pendientes: 3
+
+=====================================
+DETALLE DE CAMBIOS
+=====================================
+
+Cambio #1
+Fecha: 2026-02-15
+Descripción: Servidor
+Sección: Servidores
+Versión anterior: 1.2
+Versión nueva: 1.3
+Responsable: Emanuel
+Estado: Pendiente
+-------------------------------------
+
+Cambio #2
+Fecha: 2026-02-15
+Descripción: fdasfd
+Sección: fdsaf
+Versión anterior: fdasf
+Versión nueva: fdsaf
+Responsable: fdsafd
+Estado: Pendiente
+-------------------------------------
+
+Cambio #3
+Fecha: 2026-02-15
+Descripción: fdsfds
+Sección: fds
+Versión anterior: fdsa
+Versión nueva: fds
+Responsable: Emanuel
+Estado: Pendiente
+-------------------------------------
+
